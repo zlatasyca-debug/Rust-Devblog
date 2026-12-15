@@ -1,0 +1,830 @@
+{
+  "01.10.2026": {
+    "tag": "2.0.7783",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7783/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7783/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "03.09.2026": {
+    "tag": "2.0.7676",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7676/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7676/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "06.08.2026": {
+    "tag": "2.0.7573",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7573/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7573/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "02.07.2026": {
+    "tag": "2.0.7491",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7491/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7491/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "05.06.2026": {
+    "tag": "2.0.7423",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7423/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7423/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "04.06.2026": {
+    "tag": "2.0.7416",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7416/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7416/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "08.05.2026": {
+    "tag": "2.0.7330",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7330/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7330/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "07.05.2026": {
+    "tag": "2.0.7326",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7326/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7326/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "02.04.2026": {
+    "tag": "2.0.7244",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7244/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7244/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "05.03.2026": {
+    "tag": "2.0.7148",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7148/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.7148/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "05.02.2026": {
+    "tag": "2.0.6999",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6999/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6999/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "18.12.2025": {
+    "tag": "2.0.6828",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6828/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6828/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "04.12.2025": {
+    "tag": "2.0.6756",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6756/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6756/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "03.12.2025": {
+    "tag": "2.0.6756",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6756/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6756/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "06.11.2025": {
+    "tag": "2.0.6627",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6627/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6627/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "23.10.2025": {
+    "tag": "2.0.6613",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6613/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6613/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "02.10.2025": {
+    "tag": "2.0.6594",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6594/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6594/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "04.09.2025": {
+    "tag": "2.0.6573",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6573/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6573/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "07.08.2025": {
+    "tag": "2.0.6540",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6540/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6540/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "10.07.2025": {
+    "tag": "2.0.6511",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6511/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6511/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "03.07.2025": {
+    "tag": "2.0.6507",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6507/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6507/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "05.06.2025": {
+    "tag": "2.0.6485",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6485/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6485/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "01.05.2025": {
+    "tag": "2.0.6452",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6452/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6452/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "10.04.2025": {
+    "tag": "2.0.6432",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6432/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6432/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "03.04.2025": {
+    "tag": "2.0.6425",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6425/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6425/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "13.03.2025": {
+    "tag": "2.0.6410",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6410/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6410/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "06.03.2025": {
+    "tag": "2.0.6399",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6399/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6399/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "07.02.2025": {
+    "tag": "2.0.6376",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6376/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6376/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "06.02.2025": {
+    "tag": "2.0.6374",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6374/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6374/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "23.01.2025": {
+    "tag": "2.0.6352",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6352/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6352/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "16.12.2024": {
+    "tag": "2.0.6333",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6333/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6333/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "05.12.2024": {
+    "tag": "2.0.6329",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6329/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6329/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "07.11.2024": {
+    "tag": "2.0.6317",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6317/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6317/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "28.10.2024": {
+    "tag": "2.0.6308",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6308/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6308/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "05.09.2024": {
+    "tag": "2.0.6279",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6279/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6279/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "01.08.2024": {
+    "tag": "2.0.6259",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6259/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6259/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "15.07.2024": {
+    "tag": "2.0.6249",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6249/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6249/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "04.07.2024": {
+    "tag": "2.0.6233",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6233/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6233/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "06.06.2024": {
+    "tag": "2.0.6214",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6214/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6214/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "03.05.2024": {
+    "tag": "2.0.6198",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6198/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6198/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "02.05.2024": {
+    "tag": "2.0.6197",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6197/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6197/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "04.04.2024": {
+    "tag": "2.0.6155",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6155/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6155/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "21.03.2024": {
+    "tag": "2.0.6141",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6141/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6141/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "07.03.2024": {
+    "tag": "2.0.6138",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6138/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6138/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "07.02.2024": {
+    "tag": "2.0.6123",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6123/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6123/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "01.02.2024": {
+    "tag": "2.0.6117",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6117/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6117/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "04.01.2024": {
+    "tag": "2.0.6101",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6101/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6101/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "16.12.2023": {
+    "tag": "2.0.6096",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6096/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6096/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "08.12.2023": {
+    "tag": "2.0.6093",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6093/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6093/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "07.12.2023": {
+    "tag": "2.0.6089",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6089/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6089/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "02.11.2023": {
+    "tag": "2.0.6055",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6055/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6055/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "23.10.2023": {
+    "tag": "2.0.6055",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6055/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6055/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "05.10.2023": {
+    "tag": "2.0.6041",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6041/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6041/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "07.09.2023": {
+    "tag": "2.0.6011",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6011/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.6011/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/win-x64.Compiler.exe",
+    "compiler_windows_file": "Oxide.Compiler.exe",
+    "compiler_linux_url": "https://downloads.oxidemod.com/artifacts/Oxide.Compiler/master/linux-x64.Compiler",
+    "compiler_linux_file": "Oxide.Compiler"
+  },
+  "03.08.2023": {
+    "tag": "2.0.5964",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5964/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5964/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "06.07.2023": {
+    "tag": "2.0.5917",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5917/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5917/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "01.06.2023": {
+    "tag": "2.0.5895",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5895/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5895/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "04.05.2023": {
+    "tag": "2.0.5848",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5848/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5848/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "06.04.2023": {
+    "tag": "2.0.5791",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5791/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5791/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "02.03.2023": {
+    "tag": "2.0.5765",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5765/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5765/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "05.01.2023": {
+    "tag": "2.0.5739",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5739/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5739/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "15.12.2022": {
+    "tag": "2.0.5727",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5727/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5727/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "01.12.2022": {
+    "tag": "2.0.5714",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5714/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5714/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "03.11.2022": {
+    "tag": "2.0.5702",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5702/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5702/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "21.10.2022": {
+    "tag": "2.0.5688",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5688/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5688/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "20.10.2022": {
+    "tag": "2.0.5687",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5687/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5687/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "06.10.2022": {
+    "tag": "2.0.5673",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5673/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5673/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "28.09.2022": {
+    "tag": "2.0.5662",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5662/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5662/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "01.09.2022": {
+    "tag": "2.0.5644",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5644/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5644/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "26.08.2022": {
+    "tag": "2.0.5642",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5642/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5642/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "04.08.2022": {
+    "tag": "2.0.5607",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5607/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5607/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "07.07.2022": {
+    "tag": "2.0.5581",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5581/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5581/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "02.06.2022": {
+    "tag": "2.0.5532",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5532/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5532/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "05.05.2022": {
+    "tag": "2.0.5476",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5476/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5476/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "07.04.2022": {
+    "tag": "2.0.5433",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5433/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5433/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "07.03.2022": {
+    "tag": "2.0.5419",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5419/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5419/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "03.03.2022": {
+    "tag": "2.0.5414",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5414/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5414/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "03.02.2022": {
+    "tag": "2.0.5373",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5373/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5373/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "28.01.2022": {
+    "tag": "2.0.5355",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5355/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5355/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "06.01.2022": {
+    "tag": "2.0.5334",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5334/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5334/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "16.12.2021": {
+    "tag": "2.0.5297",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5297/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5297/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "02.12.2021": {
+    "tag": "2.0.5282",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5282/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5282/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "18.11.2021": {
+    "tag": "2.0.5276",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5276/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5276/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "04.11.2021": {
+    "tag": "2.0.5264",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5264/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5264/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "30.10.2021": {
+    "tag": "2.0.5262",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5262/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5262/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "07.10.2021": {
+    "tag": "2.0.5217",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5217/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5217/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "02.09.2021": {
+    "tag": "2.0.5186",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5186/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5186/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "05.08.2021": {
+    "tag": "2.0.5149",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5149/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5149/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "05.07.2021": {
+    "tag": "2.0.5113",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5113/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5113/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "01.07.2021": {
+    "tag": "2.0.5081",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5081/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5081/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "03.06.2021": {
+    "tag": "2.0.5057",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5057/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5057/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  },
+  "06.05.2021": {
+    "tag": "2.0.5035",
+    "download_windows": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5035/Oxide.Rust.zip",
+    "download_linux": "https://github.com/OxideMod/Oxide.Rust/releases/download/2.0.5035/Oxide.Rust-linux.zip",
+    "compiler_windows_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.exe",
+    "compiler_windows_file": "Compiler.exe",
+    "compiler_linux_url": "https://github.com/OxideMod/Oxide.CSharp/releases/download/assets/Compiler.x86_x64",
+    "compiler_linux_file": "Compiler.x86_x64"
+  }
+}

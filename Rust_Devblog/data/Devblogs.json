@@ -1,0 +1,2082 @@
+[
+  {
+    "devblog_title": "Livestock Update",
+    "date": "01.10.2026",
+    "protocol": "2634"
+  },
+  {
+    "devblog_title": "Breach and Clear",
+    "date": "03.09.2026",
+    "protocol": "2633"
+  },
+  {
+    "devblog_title": "Power Trip",
+    "date": "06.08.2026",
+    "protocol": "2632"
+  },
+  {
+    "devblog_title": "Common Ground",
+    "date": "02.07.2026",
+    "protocol": "2631"
+  },
+  {
+    "devblog_title": "Built Different",
+    "date": "04.06.2026",
+    "protocol": "2627"
+  },
+  {
+    "devblog_title": "Upgrade hard, raid harder",
+    "date": "07.05.2026",
+    "protocol": "2625"
+  },
+  {
+    "devblog_title": "Spring Clean",
+    "date": "02.04.2026",
+    "protocol": "2623"
+  },
+  {
+    "devblog_title": "Shipshape",
+    "date": "05.03.2026",
+    "protocol": "2622"
+  },
+  {
+    "devblog_title": "Naval Update",
+    "date": "05.02.2026",
+    "protocol": "2621"
+  },
+  {
+    "devblog_title": "Surviving 12 Years",
+    "date": "01.01.2026",
+    "protocol": "2617"
+  },
+  {
+    "devblog_title": "Silent Night, Violent Night",
+    "date": "18.12.2025",
+    "protocol": "2616"
+  },
+  {
+    "devblog_title": "Getting It Right",
+    "date": "03.12.2025",
+    "protocol": "2615"
+  },
+  {
+    "devblog_title": "Pivot Or Die",
+    "date": "06.11.2025",
+    "protocol": "2604"
+  },
+  {
+    "devblog_title": "Rust x Warhammer 40,000 Pack",
+    "date": "23.10.2025",
+    "protocol": "2603"
+  },
+  {
+    "devblog_title": "Meta Shift",
+    "date": "02.10.2025",
+    "protocol": "2602"
+  },
+  {
+    "devblog_title": "Maintenance",
+    "date": "04.09.2025",
+    "protocol": "2597"
+  },
+  {
+    "devblog_title": "Harder Core",
+    "date": "07.08.2025",
+    "protocol": "2594"
+  },
+  {
+    "devblog_title": "Friends with Benefits",
+    "date": "03.07.2025",
+    "protocol": "2592"
+  },
+  {
+    "devblog_title": "Nerfed, Buffed, Balanced?",
+    "date": "05.06.2025",
+    "protocol": "2590"
+  },
+  {
+    "devblog_title": "Jungle Update",
+    "date": "01.05.2025",
+    "protocol": "2588"
+  },
+  {
+    "devblog_title": "Easter 2025",
+    "date": "10.04.2025",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Soft Refresh",
+    "date": "03.04.2025",
+    "protocol": "2585"
+  },
+  {
+    "devblog_title": "Premium Servers",
+    "date": "13.03.2025",
+    "protocol": "2583"
+  },
+  {
+    "devblog_title": "Crafting Update",
+    "date": "06.03.2025",
+    "protocol": "2582"
+  },
+  {
+    "devblog_title": "Primitive",
+    "date": "06.02.2025",
+    "protocol": "2580"
+  },
+  {
+    "devblog_title": "Lunar New Year 2025",
+    "date": "23.01.2025",
+    "protocol": "2574"
+  },
+  {
+    "devblog_title": "11 Years Strong",
+    "date": "02.01.2025",
+    "protocol": "2573"
+  },
+  {
+    "devblog_title": "Season's beatings",
+    "date": "16.12.2024",
+    "protocol": "2571"
+  },
+  {
+    "devblog_title": "Polish and Progress",
+    "date": "05.12.2024",
+    "protocol": "2570"
+  },
+  {
+    "devblog_title": "Armed and Animated",
+    "date": "07.11.2024",
+    "protocol": "2567"
+  },
+  {
+    "devblog_title": "Halloween 2024",
+    "date": "28.10.2024",
+    "protocol": "2565"
+  },
+  {
+    "devblog_title": "World Update 2.0",
+    "date": "03.10.2024",
+    "protocol": "2564"
+  },
+  {
+    "devblog_title": "Time To Kill",
+    "date": "05.09.2024",
+    "protocol": "2556"
+  },
+  {
+    "devblog_title": "Stay Alert",
+    "date": "01.08.2024",
+    "protocol": "2555"
+  },
+  {
+    "devblog_title": "Road Renegades",
+    "date": "04.07.2024",
+    "protocol": "2553"
+  },
+  {
+    "devblog_title": "Seismic Shift",
+    "date": "06.06.2024",
+    "protocol": "2548"
+  },
+  {
+    "devblog_title": "Meta Madness",
+    "date": "02.05.2024",
+    "protocol": "2547"
+  },
+  {
+    "devblog_title": "Waves Of Change",
+    "date": "04.04.2024",
+    "protocol": "2546"
+  },
+  {
+    "devblog_title": "Easter 2024",
+    "date": "21.03.2024",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Lighting The Way",
+    "date": "07.03.2024",
+    "protocol": "2524"
+  },
+  {
+    "devblog_title": "Lunar New Year 2024",
+    "date": "07.02.2024",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Bags To Riches",
+    "date": "01.02.2024",
+    "protocol": "2519"
+  },
+  {
+    "devblog_title": "Surviving a Decade",
+    "date": "04.01.2024",
+    "protocol": "2516"
+  },
+  {
+    "devblog_title": "Merry Rustmas",
+    "date": "16.12.2023",
+    "protocol": null
+  },
+  {
+    "devblog_title": "10 Years Of Rust",
+    "date": "07.12.2023",
+    "protocol": "2515"
+  },
+  {
+    "devblog_title": "Coupling The Rails",
+    "date": "02.11.2023",
+    "protocol": "2511"
+  },
+  {
+    "devblog_title": "Happy Halloween",
+    "date": "23.10.2023",
+    "protocol": "2509"
+  },
+  {
+    "devblog_title": "Solid foundations",
+    "date": "05.10.2023",
+    "protocol": "2508"
+  },
+  {
+    "devblog_title": "Airborne",
+    "date": "07.09.2023",
+    "protocol": "2506"
+  },
+  {
+    "devblog_title": "Wounded ☠️",
+    "date": "03.08.2023",
+    "protocol": "2405"
+  },
+  {
+    "devblog_title": "Deep Sea",
+    "date": "06.07.2023",
+    "protocol": "2398"
+  },
+  {
+    "devblog_title": "Bags to Battles",
+    "date": "01.06.2023",
+    "protocol": "2392"
+  },
+  {
+    "devblog_title": "R.U.S.T",
+    "date": "04.05.2023",
+    "protocol": "2388"
+  },
+  {
+    "devblog_title": "Make your Mark",
+    "date": "06.04.2023",
+    "protocol": "2380"
+  },
+  {
+    "devblog_title": "Eye In The Sky",
+    "date": "02.03.2023",
+    "protocol": "2377"
+  },
+  {
+    "devblog_title": "Industrial Update",
+    "date": "02.02.2023",
+    "protocol": "2370"
+  },
+  {
+    "devblog_title": "Surviving 10 years",
+    "date": "05.01.2023",
+    "protocol": "2367"
+  },
+  {
+    "devblog_title": "Xmas - Gingerbread Mines",
+    "date": "15.12.2022",
+    "protocol": "2366"
+  },
+  {
+    "devblog_title": "The Big QOL Update",
+    "date": "01.12.2022",
+    "protocol": "2365"
+  },
+  {
+    "devblog_title": "Prototype 17",
+    "date": "03.11.2022",
+    "protocol": "2362"
+  },
+  {
+    "devblog_title": "Halloween 2022",
+    "date": "20.10.2022",
+    "protocol": "2360"
+  },
+  {
+    "devblog_title": "The Lumberjack",
+    "date": "06.10.2022",
+    "protocol": "2359"
+  },
+  {
+    "devblog_title": "Hardcore Gamemode",
+    "date": "01.09.2022",
+    "protocol": "2356"
+  },
+  {
+    "devblog_title": "Hardcore Gamemode",
+    "date": "26.08.2022",
+    "protocol": "2357"
+  },
+  {
+    "devblog_title": "Trainyard Unloading",
+    "date": "04.08.2022",
+    "protocol": "2352"
+  },
+  {
+    "devblog_title": "July Update",
+    "date": "07.07.2022",
+    "protocol": "2348"
+  },
+  {
+    "devblog_title": "The Combat Update",
+    "date": "02.06.2022",
+    "protocol": "2345"
+  },
+  {
+    "devblog_title": "Above-ground Trains Update",
+    "date": "05.05.2022",
+    "protocol": "2336"
+  },
+  {
+    "devblog_title": "Zipline & Rail Update",
+    "date": "07.04.2022",
+    "protocol": "2332"
+  },
+  {
+    "devblog_title": "March 2022 Update",
+    "date": "03.03.2022",
+    "protocol": "2330"
+  },
+  {
+    "devblog_title": "Arctic Update",
+    "date": "03.02.2022",
+    "protocol": "2328"
+  },
+  {
+    "devblog_title": "Lunar New Year",
+    "date": "28.01.2022",
+    "protocol": "2326"
+  },
+  {
+    "devblog_title": "Onwards and Upwards",
+    "date": "06.01.2022",
+    "protocol": "2325"
+  },
+  {
+    "devblog_title": "Season's Beatings!",
+    "date": "16.12.2021",
+    "protocol": "2324"
+  },
+  {
+    "devblog_title": "December Update",
+    "date": "02.12.2021",
+    "protocol": "2323"
+  },
+  {
+    "devblog_title": "Permanent Store",
+    "date": "18.11.2021",
+    "protocol": "2322"
+  },
+  {
+    "devblog_title": "MLRS & desert base update",
+    "date": "04.11.2021",
+    "protocol": "2321"
+  },
+  {
+    "devblog_title": "Halloween 2021 - Darkness falls",
+    "date": "30.10.2021",
+    "protocol": "2320"
+  },
+  {
+    "devblog_title": "Missions & QOL",
+    "date": "07.10.2021",
+    "protocol": "2318"
+  },
+  {
+    "devblog_title": "September Update",
+    "date": "02.09.2021",
+    "protocol": "2314"
+  },
+  {
+    "devblog_title": "Going Deep",
+    "date": "05.08.2021",
+    "protocol": "2311"
+  },
+  {
+    "devblog_title": "Wounding Update & Voice Props DLC",
+    "date": "01.07.2021",
+    "protocol": "2306"
+  },
+  {
+    "devblog_title": "Contacts",
+    "date": "03.06.2021",
+    "protocol": "2303"
+  },
+  {
+    "devblog_title": "World Revamp",
+    "date": "06.05.2021",
+    "protocol": "2301"
+  },
+  {
+    "devblog_title": "Gestures Update",
+    "date": "01.04.2021",
+    "protocol": "2293"
+  },
+  {
+    "devblog_title": "Freight Transit Line",
+    "date": "04.03.2021",
+    "protocol": "2283"
+  },
+  {
+    "devblog_title": "Lunar New Year",
+    "date": "11.02.2021",
+    "protocol": "2211"
+  },
+  {
+    "devblog_title": "Softcore Gamemode Update",
+    "date": "04.02.2021",
+    "protocol": "2279"
+  },
+  {
+    "devblog_title": "January Update",
+    "date": "07.01.2021",
+    "protocol": "2275"
+  },
+  {
+    "devblog_title": "Season's Beatings!",
+    "date": "17.12.2020",
+    "protocol": "2274"
+  },
+  {
+    "devblog_title": "Tech Tree Update",
+    "date": "03.12.2020",
+    "protocol": "2271"
+  },
+  {
+    "devblog_title": "Rust Twitch Drop Event",
+    "date": "12.11.2020",
+    "protocol": "2268"
+  },
+  {
+    "devblog_title": "Stables Update",
+    "date": "05.11.2020",
+    "protocol": "2267"
+  },
+  {
+    "devblog_title": "Happy Halloween 2020",
+    "date": "26.10.2020",
+    "protocol": "2261"
+  },
+  {
+    "devblog_title": "Elevator Update",
+    "date": "01.10.2020",
+    "protocol": "2260"
+  },
+  {
+    "devblog_title": "Boat Vendor Update",
+    "date": "03.09.2020",
+    "protocol": "2256"
+  },
+  {
+    "devblog_title": "Mixing Table Update",
+    "date": "06.08.2020",
+    "protocol": "2252"
+  },
+  {
+    "devblog_title": "Sunburn DLC",
+    "date": "09.07.2020",
+    "protocol": "2245"
+  },
+  {
+    "devblog_title": "Modular Vehicles Update",
+    "date": "02.07.2020",
+    "protocol": "2242"
+  },
+  {
+    "devblog_title": "Companion App Update",
+    "date": "04.06.2020",
+    "protocol": "2225"
+  },
+  {
+    "devblog_title": "Vehicles Beta Branch",
+    "date": "18.05.2020",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Night Vision Update",
+    "date": "07.05.2020",
+    "protocol": "2223"
+  },
+  {
+    "devblog_title": "Farming 2.0 Update",
+    "date": "02.04.2020",
+    "protocol": "2220"
+  },
+  {
+    "devblog_title": "CCTV Update",
+    "date": "05.03.2020",
+    "protocol": "2218"
+  },
+  {
+    "devblog_title": "Modular Turrets",
+    "date": "06.02.2020",
+    "protocol": "2215"
+  },
+  {
+    "devblog_title": "Lunar New Year",
+    "date": "23.01.2020",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Season's Beatings!",
+    "date": "18.12.2019",
+    "protocol": "2209"
+  },
+  {
+    "devblog_title": "The Instrument Update",
+    "date": "05.12.2019",
+    "protocol": "2208"
+  },
+  {
+    "devblog_title": "The Tree Fix Update",
+    "date": "11.11.2019",
+    "protocol": "2202"
+  },
+  {
+    "devblog_title": "The Tree Fix Update",
+    "date": "07.11.2019",
+    "protocol": "2203"
+  },
+  {
+    "devblog_title": "The Tree Fix Update",
+    "date": "07.11.2019",
+    "protocol": "2201"
+  },
+  {
+    "devblog_title": "Halloween 2019",
+    "date": "18.10.2019",
+    "protocol": "2197"
+  },
+  {
+    "devblog_title": "Horse Equipment Update",
+    "date": "03.10.2019",
+    "protocol": "2194"
+  },
+  {
+    "devblog_title": "Transport Helicopter Update",
+    "date": "30.08.2019",
+    "protocol": "2190"
+  },
+  {
+    "devblog_title": "Excavator Update",
+    "date": "01.08.2019",
+    "protocol": "2183"
+  },
+  {
+    "devblog_title": "July Update",
+    "date": "04.07.2019",
+    "protocol": "2180"
+  },
+  {
+    "devblog_title": "Giddy Up!",
+    "date": "14.06.2019",
+    "protocol": "2175"
+  },
+  {
+    "devblog_title": "Giddy Up!",
+    "date": "06.06.2019",
+    "protocol": "2177"
+  },
+  {
+    "devblog_title": "Giddy Up!",
+    "date": "06.06.2019",
+    "protocol": "2170"
+  },
+  {
+    "devblog_title": "The Smol Update",
+    "date": "02.05.2019",
+    "protocol": "2164"
+  },
+  {
+    "devblog_title": "Happy Easter",
+    "date": "19.04.2019",
+    "protocol": "2163"
+  },
+  {
+    "devblog_title": "QoL Update",
+    "date": "04.04.2019",
+    "protocol": "2161"
+  },
+  {
+    "devblog_title": "The Oil Rig Update",
+    "date": "08.03.2019",
+    "protocol": "2153"
+  },
+  {
+    "devblog_title": "The Oil Rig Update",
+    "date": "07.03.2019",
+    "protocol": "2155"
+  },
+  {
+    "devblog_title": "The Air Power Update",
+    "date": "09.02.2019",
+    "protocol": "2150"
+  },
+  {
+    "devblog_title": "The Air Power Update",
+    "date": "07.02.2019",
+    "protocol": "2151"
+  },
+  {
+    "devblog_title": "The Air Power Update",
+    "date": "01.02.2019",
+    "protocol": "2140"
+  },
+  {
+    "devblog_title": "Happy New Year!",
+    "date": "03.01.2019",
+    "protocol": "2210"
+  },
+  {
+    "devblog_title": "Season's Beatings",
+    "date": "13.12.2018",
+    "protocol": null
+  },
+  {
+    "devblog_title": "The Electric Anniversary",
+    "date": "07.12.2018",
+    "protocol": "2137"
+  },
+  {
+    "devblog_title": "The Electric Anniversary",
+    "date": "06.12.2018",
+    "protocol": "2138"
+  },
+  {
+    "devblog_title": "The Hot Air Balloon Update",
+    "date": "01.11.2018",
+    "protocol": "2126"
+  },
+  {
+    "devblog_title": "The Cargo Ship Update",
+    "date": "11.10.2018",
+    "protocol": "2118"
+  },
+  {
+    "devblog_title": "The Cargo Ship Update",
+    "date": "04.10.2018",
+    "protocol": "2121"
+  },
+  {
+    "devblog_title": "The Performance Update",
+    "date": "06.09.2018",
+    "protocol": "2112"
+  },
+  {
+    "devblog_title": "The Bandit Town Update",
+    "date": "02.08.2018",
+    "protocol": "2108"
+  },
+  {
+    "devblog_title": "The Team Update",
+    "date": "19.07.2018",
+    "protocol": "2099"
+  },
+  {
+    "devblog_title": "The Team Update",
+    "date": "05.07.2018",
+    "protocol": "2100"
+  },
+  {
+    "devblog_title": "The Puzzle Update",
+    "date": "08.06.2018",
+    "protocol": "2094"
+  },
+  {
+    "devblog_title": "The Compound Update",
+    "date": "03.05.2018",
+    "protocol": "2086"
+  },
+  {
+    "devblog_title": "Vehicle Update",
+    "date": "10.04.2018",
+    "protocol": "2080"
+  },
+  {
+    "devblog_title": "Vehicle Update",
+    "date": "06.04.2018",
+    "protocol": "2078"
+  },
+  {
+    "devblog_title": "Vehicle Update",
+    "date": "05.04.2018",
+    "protocol": "2081"
+  },
+  {
+    "devblog_title": "Devblog 198",
+    "date": "22.03.2018",
+    "protocol": "2064"
+  },
+  {
+    "devblog_title": "Devblog 198",
+    "date": "15.03.2018",
+    "protocol": "2063"
+  },
+  {
+    "devblog_title": "Devblog 198",
+    "date": "08.03.2018",
+    "protocol": "2062"
+  },
+  {
+    "devblog_title": "Devblog 198",
+    "date": "01.03.2018",
+    "protocol": "2065"
+  },
+  {
+    "devblog_title": "Not a Devblog",
+    "date": "15.02.2018",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 197",
+    "date": "08.02.2018",
+    "protocol": "2057"
+  },
+  {
+    "devblog_title": "Devblog 196",
+    "date": "01.02.2018",
+    "protocol": "2054"
+  },
+  {
+    "devblog_title": "Devblog 195",
+    "date": "25.01.2018",
+    "protocol": "2053"
+  },
+  {
+    "devblog_title": "Обновление Rust 2052 за 25.01.2018",
+    "date": "25.01.2018",
+    "protocol": "2052"
+  },
+  {
+    "devblog_title": "Devblog 194",
+    "date": "18.01.2018",
+    "protocol": "2051b"
+  },
+  {
+    "devblog_title": "Devblog 193",
+    "date": "11.01.2018",
+    "protocol": "2050"
+  },
+  {
+    "devblog_title": "Обновление Rust 2050 за 11.01.2018",
+    "date": "11.01.2018",
+    "protocol": "2050"
+  },
+  {
+    "devblog_title": "Devblog 192",
+    "date": "04.01.2018",
+    "protocol": "2049"
+  },
+  {
+    "devblog_title": "Обновление Rust 2048 за 28.12.2017",
+    "date": "28.12.2017",
+    "protocol": "2048"
+  },
+  {
+    "devblog_title": "Devblog 191",
+    "date": "21.12.2017",
+    "protocol": "2048"
+  },
+  {
+    "devblog_title": "Обновление Rust 2046 за 15.12.2017",
+    "date": "15.12.2017",
+    "protocol": "2046"
+  },
+  {
+    "devblog_title": "Devblog 190",
+    "date": "14.12.2017",
+    "protocol": "2046"
+  },
+  {
+    "devblog_title": "Обновление Rust 2043 за 8.12.2017",
+    "date": "08.12.2017",
+    "protocol": "2043"
+  },
+  {
+    "devblog_title": "Devblog 189",
+    "date": "07.12.2017",
+    "protocol": "2043"
+  },
+  {
+    "devblog_title": "Обновление Rust 2038 за 1.12.2017",
+    "date": "01.12.2017",
+    "protocol": "2038"
+  },
+  {
+    "devblog_title": "Devblog 188",
+    "date": "30.11.2017",
+    "protocol": "2038"
+  },
+  {
+    "devblog_title": "Devblog 187",
+    "date": "23.11.2017",
+    "protocol": "2037"
+  },
+  {
+    "devblog_title": "Обновление Rust 2036 за 17.11.2017",
+    "date": "17.11.2017",
+    "protocol": "2036"
+  },
+  {
+    "devblog_title": "Devblog 186",
+    "date": "16.11.2017",
+    "protocol": "2036"
+  },
+  {
+    "devblog_title": "Devblog 185 - Post Mortem",
+    "date": "11.11.2017",
+    "protocol": "2034"
+  },
+  {
+    "devblog_title": "Обновление Rust 2033 за 10.11.2017",
+    "date": "10.11.2017",
+    "protocol": "2033"
+  },
+  {
+    "devblog_title": "Devblog 185",
+    "date": "09.11.2017",
+    "protocol": "2034"
+  },
+  {
+    "devblog_title": "Devblog 184 - Post Mortem",
+    "date": "03.11.2017",
+    "protocol": "2032"
+  },
+  {
+    "devblog_title": "Devblog 184",
+    "date": "02.11.2017",
+    "protocol": "2031"
+  },
+  {
+    "devblog_title": "Обновление Rust 2027 за 27.10.2017",
+    "date": "27.10.2017",
+    "protocol": "2027"
+  },
+  {
+    "devblog_title": "Devblog 183",
+    "date": "26.10.2017",
+    "protocol": "2027"
+  },
+  {
+    "devblog_title": "Обновление Rust 2024 за 23.10.2017",
+    "date": "23.10.2017",
+    "protocol": "2024"
+  },
+  {
+    "devblog_title": "Devblog 182",
+    "date": "19.10.2017",
+    "protocol": "2024"
+  },
+  {
+    "devblog_title": "Devblog 181",
+    "date": "12.10.2017",
+    "protocol": "2023"
+  },
+  {
+    "devblog_title": "Обновление Rust 2023 за 12.10.2017",
+    "date": "12.10.2017",
+    "protocol": "2023"
+  },
+  {
+    "devblog_title": "Devblog 180",
+    "date": "05.10.2017",
+    "protocol": "2022"
+  },
+  {
+    "devblog_title": "Обновление Rust 2022 за 5.10.2017",
+    "date": "05.10.2017",
+    "protocol": "2022"
+  },
+  {
+    "devblog_title": "Devblog 179",
+    "date": "28.09.2017",
+    "protocol": "2017"
+  },
+  {
+    "devblog_title": "Devblog 178",
+    "date": "21.09.2017",
+    "protocol": "2016"
+  },
+  {
+    "devblog_title": "Devblog 177",
+    "date": "14.09.2017",
+    "protocol": "2013"
+  },
+  {
+    "devblog_title": "Обновление Rust 2013 за 14.09.2017",
+    "date": "14.09.2017",
+    "protocol": "2013"
+  },
+  {
+    "devblog_title": "Devblog 176",
+    "date": "07.09.2017",
+    "protocol": "2012"
+  },
+  {
+    "devblog_title": "Devblog 175",
+    "date": "31.08.2017",
+    "protocol": "2011"
+  },
+  {
+    "devblog_title": "Devblog 174",
+    "date": "24.08.2017",
+    "protocol": "2010"
+  },
+  {
+    "devblog_title": "Devblog 173",
+    "date": "17.08.2017",
+    "protocol": "2009"
+  },
+  {
+    "devblog_title": "Обновление Rust 2009 за 17.08.2017",
+    "date": "17.08.2017",
+    "protocol": "2009"
+  },
+  {
+    "devblog_title": "Обновление Rust 2007 за 14.08.2017",
+    "date": "14.08.2017",
+    "protocol": "2007"
+  },
+  {
+    "devblog_title": "Devblog 172",
+    "date": "10.08.2017",
+    "protocol": "2007"
+  },
+  {
+    "devblog_title": "Обновление Rust 2003 за 7.08.2017",
+    "date": "07.08.2017",
+    "protocol": "2003"
+  },
+  {
+    "devblog_title": "Devblog 171",
+    "date": "03.08.2017",
+    "protocol": "2003"
+  },
+  {
+    "devblog_title": "Devblog 170",
+    "date": "27.07.2017",
+    "protocol": "2001"
+  },
+  {
+    "devblog_title": "Devblog 169",
+    "date": "20.07.2017",
+    "protocol": "2000"
+  },
+  {
+    "devblog_title": "Devblog 168",
+    "date": "13.07.2017",
+    "protocol": "1998"
+  },
+  {
+    "devblog_title": "Devblog 167",
+    "date": "06.07.2017",
+    "protocol": "1997"
+  },
+  {
+    "devblog_title": "Devblog 166",
+    "date": "29.06.2017",
+    "protocol": "1995"
+  },
+  {
+    "devblog_title": "Обновление Rust 1993 за 26.06.2017",
+    "date": "26.06.2017",
+    "protocol": "1993"
+  },
+  {
+    "devblog_title": "Devblog 165",
+    "date": "21.06.2017",
+    "protocol": "1993"
+  },
+  {
+    "devblog_title": "Обновление Rust 1992 за 15.06.2017",
+    "date": "15.06.2017",
+    "protocol": "1992"
+  },
+  {
+    "devblog_title": "Devblog 164",
+    "date": "14.06.2017",
+    "protocol": "1992"
+  },
+  {
+    "devblog_title": "Devblog 163",
+    "date": "07.06.2017",
+    "protocol": "1991"
+  },
+  {
+    "devblog_title": "Devblog 162",
+    "date": "01.06.2017",
+    "protocol": "1989"
+  },
+  {
+    "devblog_title": "Обновление Rust 1989 за 1.06.2017",
+    "date": "01.06.2017",
+    "protocol": "1989"
+  },
+  {
+    "devblog_title": "Devblog 161",
+    "date": "25.05.2017",
+    "protocol": "1988"
+  },
+  {
+    "devblog_title": "Devblog 160",
+    "date": "18.05.2017",
+    "protocol": "1987"
+  },
+  {
+    "devblog_title": "Обновление Rust 1985 за 12.05.2017",
+    "date": "12.05.2017",
+    "protocol": "1985"
+  },
+  {
+    "devblog_title": "Devblog 159",
+    "date": "11.05.2017",
+    "protocol": "1985"
+  },
+  {
+    "devblog_title": "Devblog 158",
+    "date": "04.05.2017",
+    "protocol": "1984"
+  },
+  {
+    "devblog_title": "Обновление Rust 1984 за 4.05.2017",
+    "date": "04.05.2017",
+    "protocol": "1984"
+  },
+  {
+    "devblog_title": "Devblog 157",
+    "date": "27.04.2017",
+    "protocol": "1982"
+  },
+  {
+    "devblog_title": "Devblog 156",
+    "date": "20.04.2017",
+    "protocol": "1981"
+  },
+  {
+    "devblog_title": "Обновление Rust 1980 за 20.04.2017",
+    "date": "20.04.2017",
+    "protocol": "1980"
+  },
+  {
+    "devblog_title": "Devblog 155",
+    "date": "13.04.2017",
+    "protocol": "1979"
+  },
+  {
+    "devblog_title": "Обновление Rust 1979 за 13.04.2017",
+    "date": "13.04.2017",
+    "protocol": "1979"
+  },
+  {
+    "devblog_title": "Devblog 154",
+    "date": "30.03.2017",
+    "protocol": "1977"
+  },
+  {
+    "devblog_title": "Обновление Rust 1977 за 30.03.2017",
+    "date": "30.03.2017",
+    "protocol": "1977"
+  },
+  {
+    "devblog_title": "Devblog 153",
+    "date": "23.03.2017",
+    "protocol": "1976"
+  },
+  {
+    "devblog_title": "Обновление Rust 1976 за 23.03.2017",
+    "date": "23.03.2017",
+    "protocol": "1976"
+  },
+  {
+    "devblog_title": "Devblog 152",
+    "date": "16.03.2017",
+    "protocol": "1975"
+  },
+  {
+    "devblog_title": "Обновление Rust 1975 за 16.03.2017",
+    "date": "16.03.2017",
+    "protocol": "1975"
+  },
+  {
+    "devblog_title": "Обновление Rust 1972 за 13.03.2017",
+    "date": "13.03.2017",
+    "protocol": "1972"
+  },
+  {
+    "devblog_title": "Devblog 151",
+    "date": "09.03.2017",
+    "protocol": "1971"
+  },
+  {
+    "devblog_title": "Devblog 150",
+    "date": "02.03.2017",
+    "protocol": "1969"
+  },
+  {
+    "devblog_title": "Devblog 149",
+    "date": "23.02.2017",
+    "protocol": "1967"
+  },
+  {
+    "devblog_title": "Обновление Rust 1965 за 23.02.2017",
+    "date": "23.02.2017",
+    "protocol": "1965"
+  },
+  {
+    "devblog_title": "Devblog 148",
+    "date": "16.02.2017",
+    "protocol": "1964"
+  },
+  {
+    "devblog_title": "Devblog 147",
+    "date": "09.02.2017",
+    "protocol": "1960"
+  },
+  {
+    "devblog_title": "Обновление Rust 1960 за 9.02.2017",
+    "date": "09.02.2017",
+    "protocol": "1960"
+  },
+  {
+    "devblog_title": "Devblog 146",
+    "date": "02.02.2017",
+    "protocol": "1959"
+  },
+  {
+    "devblog_title": "Обновление Rust 1958 за 2.02.2017",
+    "date": "02.02.2017",
+    "protocol": "1958"
+  },
+  {
+    "devblog_title": "Devblog 145",
+    "date": "26.01.2017",
+    "protocol": "1956"
+  },
+  {
+    "devblog_title": "Devblog 144",
+    "date": "19.01.2017",
+    "protocol": "1955"
+  },
+  {
+    "devblog_title": "Обновление Rust 1954 за 19.01.2017",
+    "date": "19.01.2017",
+    "protocol": "1954"
+  },
+  {
+    "devblog_title": "Devblog 143",
+    "date": "12.01.2017",
+    "protocol": "1951"
+  },
+  {
+    "devblog_title": "Обновление Rust 1951 за 12.01.2017",
+    "date": "12.01.2017",
+    "protocol": "1951"
+  },
+  {
+    "devblog_title": "Обновление Rust 1949 за 6.01.2017",
+    "date": "06.01.2017",
+    "protocol": "1949"
+  },
+  {
+    "devblog_title": "Devblog 142",
+    "date": "05.01.2017",
+    "protocol": "1949"
+  },
+  {
+    "devblog_title": "Devblog 141",
+    "date": "22.12.2016",
+    "protocol": "1936"
+  },
+  {
+    "devblog_title": "Devblog 140",
+    "date": "16.12.2016",
+    "protocol": "1935"
+  },
+  {
+    "devblog_title": "Обновление Rust 1935 за 16.12.2016",
+    "date": "16.12.2016",
+    "protocol": "1935"
+  },
+  {
+    "devblog_title": "Devblog 139",
+    "date": "08.12.2016",
+    "protocol": "1931"
+  },
+  {
+    "devblog_title": "Обновление Rust 1931 за 8.12.2016",
+    "date": "08.12.2016",
+    "protocol": "1931"
+  },
+  {
+    "devblog_title": "Devblog 138",
+    "date": "01.12.2016",
+    "protocol": "1928"
+  },
+  {
+    "devblog_title": "Обновление Rust 1928 за 1.12.2016",
+    "date": "01.12.2016",
+    "protocol": "1928"
+  },
+  {
+    "devblog_title": "Devblog 137",
+    "date": "24.11.2016",
+    "protocol": "1926"
+  },
+  {
+    "devblog_title": "Обновление Rust 1925 за 18.11.2016",
+    "date": "18.11.2016",
+    "protocol": "1925"
+  },
+  {
+    "devblog_title": "Devblog 136",
+    "date": "17.11.2016",
+    "protocol": "1925"
+  },
+  {
+    "devblog_title": "Обновление Rust 1923 за 11.11.2016",
+    "date": "11.11.2016",
+    "protocol": "1923"
+  },
+  {
+    "devblog_title": "Devblog 135",
+    "date": "10.11.2016",
+    "protocol": "1923"
+  },
+  {
+    "devblog_title": "Обновление Rust 1920 за 7.11.2016",
+    "date": "07.11.2016",
+    "protocol": "1920"
+  },
+  {
+    "devblog_title": "Devblog 134",
+    "date": "03.11.2016",
+    "protocol": "1920"
+  },
+  {
+    "devblog_title": "Devblog 133",
+    "date": "27.10.2016",
+    "protocol": "1806"
+  },
+  {
+    "devblog_title": "Devblog 132",
+    "date": "20.10.2016",
+    "protocol": "1805"
+  },
+  {
+    "devblog_title": "Devblog 131",
+    "date": "13.10.2016",
+    "protocol": "1803"
+  },
+  {
+    "devblog_title": "Devblog 130",
+    "date": "06.10.2016",
+    "protocol": "1801"
+  },
+  {
+    "devblog_title": "Обновление Rust 1801 за 6.10.2016",
+    "date": "06.10.2016",
+    "protocol": "1801"
+  },
+  {
+    "devblog_title": "Devblog 129",
+    "date": "29.09.2016",
+    "protocol": "1700"
+  },
+  {
+    "devblog_title": "Обновление Rust 1699 за 26.09.2016",
+    "date": "26.09.2016",
+    "protocol": "1699"
+  },
+  {
+    "devblog_title": "Devblog 128",
+    "date": "22.09.2016",
+    "protocol": "1698"
+  },
+  {
+    "devblog_title": "Devblog 127",
+    "date": "15.09.2016",
+    "protocol": "1697"
+  },
+  {
+    "devblog_title": "Devblog 126",
+    "date": "08.09.2016",
+    "protocol": "1696"
+  },
+  {
+    "devblog_title": "Devblog 125",
+    "date": "01.09.2016",
+    "protocol": "1695"
+  },
+  {
+    "devblog_title": "Devblog 124",
+    "date": "25.08.2016",
+    "protocol": "1491"
+  },
+  {
+    "devblog_title": "Обновление Rust 1491 за 25.08.2016",
+    "date": "25.08.2016",
+    "protocol": "1491"
+  },
+  {
+    "devblog_title": "Devblog 123",
+    "date": "19.08.2016",
+    "protocol": "1490"
+  },
+  {
+    "devblog_title": "Devblog 122",
+    "date": "11.08.2016",
+    "protocol": "1488"
+  },
+  {
+    "devblog_title": "Devblog 121",
+    "date": "04.08.2016",
+    "protocol": "1487"
+  },
+  {
+    "devblog_title": "Devblog 120",
+    "date": "28.07.2016",
+    "protocol": "1479"
+  },
+  {
+    "devblog_title": "Devblog 119",
+    "date": "21.07.2016",
+    "protocol": "1477"
+  },
+  {
+    "devblog_title": "Devblog 118",
+    "date": "14.07.2016",
+    "protocol": "1475"
+  },
+  {
+    "devblog_title": "Devblog 100",
+    "date": "07.07.2016",
+    "protocol": "1470"
+  },
+  {
+    "devblog_title": "Обновление Rust 1470 за 7.07.2016",
+    "date": "07.07.2016",
+    "protocol": "1470"
+  },
+  {
+    "devblog_title": "Devblog 117",
+    "date": "30.06.2016",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 116",
+    "date": "23.06.2016",
+    "protocol": "1381c"
+  },
+  {
+    "devblog_title": "Devblog 115",
+    "date": "16.06.2016",
+    "protocol": "1380"
+  },
+  {
+    "devblog_title": "Devblog 114",
+    "date": "09.06.2016",
+    "protocol": "1379"
+  },
+  {
+    "devblog_title": "Devblog 113",
+    "date": "02.06.2016",
+    "protocol": "1379"
+  },
+  {
+    "devblog_title": "Devblog 112",
+    "date": "26.05.2016",
+    "protocol": "1376"
+  },
+  {
+    "devblog_title": "Devblog 111",
+    "date": "19.05.2016",
+    "protocol": "1376"
+  },
+  {
+    "devblog_title": "Devblog 110",
+    "date": "12.05.2016",
+    "protocol": "1375"
+  },
+  {
+    "devblog_title": "Обновление Rust 1372b за 11.05.2016",
+    "date": "11.05.2016",
+    "protocol": "1372b"
+  },
+  {
+    "devblog_title": "Devblog 109",
+    "date": "05.05.2016",
+    "protocol": "1372"
+  },
+  {
+    "devblog_title": "Devblog 108",
+    "date": "28.04.2016",
+    "protocol": "1368"
+  },
+  {
+    "devblog_title": "Devblog 107",
+    "date": "21.04.2016",
+    "protocol": "1367"
+  },
+  {
+    "devblog_title": "Обновление Rust 1366 за 19.04.2016",
+    "date": "19.04.2016",
+    "protocol": "1366"
+  },
+  {
+    "devblog_title": "Devblog 106",
+    "date": "14.04.2016",
+    "protocol": "1366"
+  },
+  {
+    "devblog_title": "Devblog 105",
+    "date": "07.04.2016",
+    "protocol": "1364"
+  },
+  {
+    "devblog_title": "Devblog 104",
+    "date": "31.03.2016",
+    "protocol": "1361"
+  },
+  {
+    "devblog_title": "Devblog 103",
+    "date": "24.03.2016",
+    "protocol": "1360"
+  },
+  {
+    "devblog_title": "Devblog 102",
+    "date": "17.03.2016",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 101",
+    "date": "10.03.2016",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 99.1",
+    "date": "03.03.2016",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 99",
+    "date": "25.02.2016",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 98",
+    "date": "18.02.2016",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 97",
+    "date": "11.02.2016",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 96",
+    "date": "04.02.2016",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 95",
+    "date": "28.01.2016",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 94",
+    "date": "21.01.2016",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 93",
+    "date": "14.01.2016",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 92",
+    "date": "07.01.2016",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Security Update",
+    "date": "30.12.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 91",
+    "date": "17.12.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 90",
+    "date": "10.12.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 89",
+    "date": "03.12.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 88",
+    "date": "26.11.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 87",
+    "date": "19.11.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 86",
+    "date": "12.11.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 85",
+    "date": "05.11.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 84",
+    "date": "29.10.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 83",
+    "date": "22.10.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Update!",
+    "date": "16.10.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 82",
+    "date": "15.10.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 81",
+    "date": "08.10.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 80 - Postmortem",
+    "date": "03.10.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 80",
+    "date": "01.10.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 79",
+    "date": "24.09.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 78",
+    "date": "17.09.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 77",
+    "date": "10.09.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 76",
+    "date": "03.09.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 75",
+    "date": "27.08.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 74",
+    "date": "20.08.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 73",
+    "date": "13.08.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 72",
+    "date": "06.08.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 71",
+    "date": "30.07.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 70",
+    "date": "23.07.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 69",
+    "date": "16.07.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 68",
+    "date": "09.07.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 67",
+    "date": "03.07.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Update Delay",
+    "date": "02.07.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 66",
+    "date": "25.06.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 65",
+    "date": "18.06.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 64.1 - A Miner Update",
+    "date": "12.06.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 64",
+    "date": "11.06.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 63",
+    "date": "04.06.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 62",
+    "date": "28.05.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 61",
+    "date": "21.05.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 60",
+    "date": "14.05.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 59",
+    "date": "07.05.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 58",
+    "date": "30.04.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 57",
+    "date": "23.04.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 56",
+    "date": "16.04.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 55",
+    "date": "09.04.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 54",
+    "date": "02.04.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 53",
+    "date": "26.03.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 52",
+    "date": "19.03.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 51",
+    "date": "13.03.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 50",
+    "date": "05.03.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 49",
+    "date": "26.02.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 48",
+    "date": "19.02.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Patch Update",
+    "date": "17.02.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 47",
+    "date": "13.02.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 46",
+    "date": "06.02.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 45",
+    "date": "30.01.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 44",
+    "date": "23.01.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 43",
+    "date": "16.01.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 42",
+    "date": "09.01.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 41",
+    "date": "03.01.2015",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 40",
+    "date": "28.12.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 39",
+    "date": "19.12.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 38",
+    "date": "12.12.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 37",
+    "date": "05.12.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 36",
+    "date": "29.11.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 35",
+    "date": "21.11.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 34",
+    "date": "14.11.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 33",
+    "date": "07.11.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 32",
+    "date": "31.10.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 31",
+    "date": "25.10.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 30",
+    "date": "17.10.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Devblog 29",
+    "date": "10.10.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 28",
+    "date": "03.10.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 27",
+    "date": "26.09.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 26",
+    "date": "19.09.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 25",
+    "date": "12.09.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 24",
+    "date": "05.09.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 23",
+    "date": "29.08.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 22",
+    "date": "22.08.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 21",
+    "date": "15.08.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 20",
+    "date": "08.08.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 19",
+    "date": "01.08.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 18",
+    "date": "25.07.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 17",
+    "date": "18.07.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 16",
+    "date": "11.07.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 15",
+    "date": "04.07.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 14",
+    "date": "27.06.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 13",
+    "date": "20.06.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 12",
+    "date": "13.06.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Thursday Devblog 11",
+    "date": "05.06.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 10",
+    "date": "30.05.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 9",
+    "date": "23.05.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 8",
+    "date": "16.05.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 7",
+    "date": "09.05.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 6",
+    "date": "02.05.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Thursday Devblog 5",
+    "date": "24.04.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 4",
+    "date": "18.04.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 3",
+    "date": "11.04.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog 2",
+    "date": "04.04.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Friday Devblog",
+    "date": "28.03.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "18th March Update",
+    "date": "19.03.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Updateless Week",
+    "date": "05.03.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "25th February Update",
+    "date": "25.02.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "17th Feb Update",
+    "date": "17.02.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "11th Feb Update",
+    "date": "11.02.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "6th Feb Update",
+    "date": "06.02.2014",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Quick Update",
+    "date": "30.12.2013",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Update",
+    "date": "30.12.2013",
+    "protocol": "2219"
+  },
+  {
+    "devblog_title": "Server Browser update & More Attacks",
+    "date": "29.12.2013",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Minor Update",
+    "date": "29.12.2013",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Censorship Update",
+    "date": "13.12.2013",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Server Update",
+    "date": "13.12.2013",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Update, Finally!",
+    "date": "10.12.2013",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Update about the Update",
+    "date": "07.12.2013",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Your weekly update",
+    "date": "20.11.2013",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Performance Update",
+    "date": "18.11.2013",
+    "protocol": null
+  },
+  {
+    "devblog_title": "Update Issues",
+    "date": "15.11.2013",
+    "protocol": null
+  }
+]

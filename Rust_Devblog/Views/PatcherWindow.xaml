@@ -1,0 +1,385 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window x:Class="Rust_Devblog.PatcherWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:rust_devblog="clr-namespace:Rust_Devblog"
+        Title="Патч 480 (No-Steam)"
+        Height="510"
+        Width="690"
+        WindowStartupLocation="CenterOwner"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="#00FFFFFF"
+        ShowInTaskbar="True"
+        UseLayoutRounding="True"
+        SnapsToDevicePixels="True">
+  <FrameworkElement.Resources>
+    <ResourceDictionary>
+      <BooleanToVisibilityConverter x:Key="BoolToVis" />
+      <Color x:Key="BgDarkColor">#121214</Color>
+      <Color x:Key="PanelBgColor">#1A1A1E</Color>
+      <Color x:Key="BorderColor">#2A2A32</Color>
+      <Color x:Key="AccentRustColor">#CE422B</Color>
+      <Color x:Key="AccentRustHoverColor">#E04B32</Color>
+      <Color x:Key="TextPrimaryColor">#EEEEEE</Color>
+      <Color x:Key="TextSecondaryColor">#888894</Color>
+      <Color x:Key="ConsoleBgColor">#0A0A0C</Color>
+
+      <SolidColorBrush x:Key="BgDarkBrush" Color="{StaticResource BgDarkColor}" />
+      <SolidColorBrush x:Key="PanelBgBrush" Color="{StaticResource PanelBgColor}" />
+      <SolidColorBrush x:Key="BorderBrush" Color="{StaticResource BorderColor}" />
+
+      <Style x:Key="ModernTabButton" TargetType="{x:Type RadioButton}">
+        <Setter Property="Foreground" Value="#888894" />
+        <Setter Property="FontSize" Value="12" />
+        <Setter Property="FontWeight" Value="Black" />
+        <Setter Property="Height" Value="32" />
+        <Setter Property="FrameworkElement.Cursor" Value="Hand" />
+        <Setter Property="Template">
+          <Setter.Value>
+            <ControlTemplate TargetType="{x:Type RadioButton}">
+              <Border Name="border" Background="#00FFFFFF" CornerRadius="4">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                  <Viewbox x:Name="tabIconBox"
+                           Width="{Binding Path=(rust_devblog:IconHelper.IconWidth), RelativeSource={RelativeSource TemplatedParent}}"
+                           Height="{Binding Path=(rust_devblog:IconHelper.IconHeight), RelativeSource={RelativeSource TemplatedParent}}"
+                           Margin="0,0,7,0"
+                           VerticalAlignment="Center">
+                    <Path x:Name="tabIcon"
+                          Data="{Binding Path=(rust_devblog:IconHelper.Icon), RelativeSource={RelativeSource TemplatedParent}}"
+                          Fill="{Binding Path=(rust_devblog:IconHelper.IconFill), RelativeSource={RelativeSource TemplatedParent}}"
+                          Stretch="Uniform" />
+                  </Viewbox>
+                  <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                </StackPanel>
+              </Border>
+              <ControlTemplate.Triggers>
+                <Trigger Property="rust_devblog:IconHelper.Icon" Value="{x:Null}">
+                  <Setter TargetName="tabIconBox" Property="Visibility" Value="Collapsed" />
+                </Trigger>
+                <Trigger Property="rust_devblog:IconHelper.IconFill" Value="{x:Null}">
+                  <Setter TargetName="tabIcon" Property="Fill" Value="{Binding Foreground, RelativeSource={RelativeSource TemplatedParent}}" />
+                </Trigger>
+                <Trigger Property="UIElement.IsMouseOver" Value="True">
+                  <Setter TargetName="border" Property="Border.Background" Value="#25252A" />
+                  <Setter Property="Foreground" Value="#EEEEEE" />
+                </Trigger>
+                <Trigger Property="ToggleButton.IsChecked" Value="True">
+                  <Setter TargetName="border" Property="Border.Background" Value="#CE422B" />
+                  <Setter Property="Foreground" Value="#FFFFFF" />
+                </Trigger>
+              </ControlTemplate.Triggers>
+            </ControlTemplate>
+          </Setter.Value>
+        </Setter>
+      </Style>
+
+      <Style x:Key="ModernComboBoxItem" TargetType="{x:Type ComboBoxItem}">
+        <Setter Property="Background" Value="#1A1A1E" />
+        <Setter Property="Foreground" Value="#EEEEEE" />
+        <Setter Property="Padding" Value="10,8" />
+        <Setter Property="FontSize" Value="12" />
+        <Setter Property="FontWeight" Value="Bold" />
+        <Setter Property="FrameworkElement.Cursor" Value="Hand" />
+        <Setter Property="Template">
+          <Setter.Value>
+            <ControlTemplate TargetType="{x:Type ComboBoxItem}">
+              <Border Name="itemBorder" Background="{TemplateBinding Background}" BorderBrush="#00FFFFFF" BorderThickness="0" CornerRadius="4" Padding="{TemplateBinding Padding}" Margin="1">
+                <ContentPresenter />
+              </Border>
+              <ControlTemplate.Triggers>
+                <Trigger Property="UIElement.IsMouseOver" Value="True">
+                  <Setter TargetName="itemBorder" Property="Border.Background" Value="#25252A" />
+                </Trigger>
+                <Trigger Property="ListBoxItem.IsSelected" Value="True">
+                  <Setter TargetName="itemBorder" Property="Border.Background" Value="#CE422B" />
+                  <Setter Property="Foreground" Value="#FFFFFF" />
+                </Trigger>
+              </ControlTemplate.Triggers>
+            </ControlTemplate>
+          </Setter.Value>
+        </Setter>
+      </Style>
+
+      <ControlTemplate x:Key="ComboBoxToggleButton" TargetType="{x:Type ToggleButton}">
+        <Border Name="templateRoot" Background="#0A0A0C" BorderBrush="#2A2A32" BorderThickness="1" CornerRadius="4">
+          <Grid Name="hasBorder">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="20" />
+            </Grid.ColumnDefinitions>
+            <Path Name="arrow" Grid.Column="1" Data="F1 M0,0 L4,4 L8,0" Fill="#888894" HorizontalAlignment="Center" VerticalAlignment="Center" />
+          </Grid>
+        </Border>
+        <ControlTemplate.Triggers>
+          <Trigger Property="UIElement.IsMouseOver" Value="True">
+            <Setter TargetName="templateRoot" Property="Border.BorderBrush" Value="#CE422B" />
+            <Setter TargetName="arrow" Property="Shape.Fill" Value="#CE422B" />
+          </Trigger>
+          <Trigger Property="ToggleButton.IsChecked" Value="True">
+            <Setter TargetName="templateRoot" Property="Border.BorderBrush" Value="#CE422B" />
+            <Setter TargetName="arrow" Property="Shape.Fill" Value="#CE422B" />
+          </Trigger>
+        </ControlTemplate.Triggers>
+      </ControlTemplate>
+
+      <Style x:Key="ModernComboBox" TargetType="{x:Type ComboBox}">
+        <Setter Property="Background" Value="#0A0A0C" />
+        <Setter Property="Foreground" Value="#EEEEEE" />
+        <Setter Property="BorderBrush" Value="#2A2A32" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="Padding" Value="12,8" />
+        <Setter Property="FontSize" Value="12" />
+        <Setter Property="FontWeight" Value="Bold" />
+        <Setter Property="ItemContainerStyle" Value="{StaticResource ModernComboBoxItem}" />
+        <Setter Property="Template">
+          <Setter.Value>
+            <ControlTemplate TargetType="{x:Type ComboBox}">
+              <Grid Name="mainGrid" SnapsToDevicePixels="true">
+                <ToggleButton Name="toggleButton" Focusable="false" Template="{StaticResource ComboBoxToggleButton}" IsChecked="{Binding IsDropDownOpen, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}" />
+                <ContentPresenter Name="contentPresenter" Content="{TemplateBinding SelectionBoxItem}" ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}" ContentTemplateSelector="{TemplateBinding ItemsControl.ItemTemplateSelector}" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="{TemplateBinding Padding}" IsHitTestVisible="false" />
+                <Popup Name="PART_Popup" AllowsTransparency="true" IsOpen="{TemplateBinding IsDropDownOpen}" Placement="Bottom" PopupAnimation="Slide">
+                  <Border Name="dropDownBorder" Background="#1A1A1E" BorderBrush="#CE422B" BorderThickness="1" CornerRadius="6" Margin="0,4,0,0" MinWidth="{TemplateBinding ActualWidth}">
+                    <UIElement.Effect>
+                      <DropShadowEffect BlurRadius="12" Color="#000000" Opacity="0.7" ShadowDepth="4" />
+                    </UIElement.Effect>
+                    <ScrollViewer Name="DropDownScrollViewer" MaxHeight="220">
+                      <ItemsPresenter Name="ItemsPresenter" KeyboardNavigation.DirectionalNavigation="Contained" SnapsToDevicePixels="{TemplateBinding SnapsToDevicePixels}" />
+                    </ScrollViewer>
+                  </Border>
+                </Popup>
+              </Grid>
+            </ControlTemplate>
+          </Setter.Value>
+        </Setter>
+      </Style>
+
+      <Style x:Key="ModernBtn" TargetType="{x:Type Button}">
+        <Setter Property="Background" Value="#222228" />
+        <Setter Property="Foreground" Value="#EEEEEE" />
+        <Setter Property="FontWeight" Value="Bold" />
+        <Setter Property="FontSize" Value="11.5" />
+        <Setter Property="Padding" Value="14,8" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="BorderBrush" Value="#2A2A32" />
+        <Setter Property="FrameworkElement.Cursor" Value="Hand" />
+        <Setter Property="Template">
+          <Setter.Value>
+            <ControlTemplate TargetType="{x:Type Button}">
+              <Border Name="btnBorder" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="4" Padding="{TemplateBinding Padding}">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                  <Viewbox x:Name="btnIconBox"
+                           Width="{Binding Path=(rust_devblog:IconHelper.IconWidth), RelativeSource={RelativeSource TemplatedParent}}"
+                           Height="{Binding Path=(rust_devblog:IconHelper.IconHeight), RelativeSource={RelativeSource TemplatedParent}}"
+                           Margin="0,0,7,0"
+                           VerticalAlignment="Center">
+                    <Path x:Name="btnIcon"
+                          Data="{Binding Path=(rust_devblog:IconHelper.Icon), RelativeSource={RelativeSource TemplatedParent}}"
+                          Fill="{Binding Path=(rust_devblog:IconHelper.IconFill), RelativeSource={RelativeSource TemplatedParent}}"
+                          Stretch="Uniform" />
+                  </Viewbox>
+                  <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                </StackPanel>
+              </Border>
+              <ControlTemplate.Triggers>
+                <Trigger Property="rust_devblog:IconHelper.Icon" Value="{x:Null}">
+                  <Setter TargetName="btnIconBox" Property="Visibility" Value="Collapsed" />
+                </Trigger>
+                <Trigger Property="rust_devblog:IconHelper.IconFill" Value="{x:Null}">
+                  <Setter TargetName="btnIcon" Property="Fill" Value="{Binding Foreground, RelativeSource={RelativeSource TemplatedParent}}" />
+                </Trigger>
+                <Trigger Property="UIElement.IsMouseOver" Value="True">
+                  <Setter TargetName="btnBorder" Property="Border.Background" Value="#2C2C34" />
+                  <Setter TargetName="btnBorder" Property="Border.BorderBrush" Value="#CE422B" />
+                </Trigger>
+              </ControlTemplate.Triggers>
+            </ControlTemplate>
+          </Setter.Value>
+        </Setter>
+      </Style>
+
+      <Style x:Key="PrimaryActionBtn" TargetType="{x:Type Button}">
+        <Setter Property="Foreground" Value="#FFFFFF" />
+        <Setter Property="FontWeight" Value="Black" />
+        <Setter Property="FontSize" Value="13" />
+        <Setter Property="Padding" Value="20,10" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="FrameworkElement.Cursor" Value="Hand" />
+        <Setter Property="Template">
+          <Setter.Value>
+            <ControlTemplate TargetType="{x:Type Button}">
+              <Border Name="btnBorder" CornerRadius="6" Padding="{TemplateBinding Padding}">
+                <Border.Background>
+                  <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                    <GradientStop Color="#CE422B" Offset="0.0" />
+                    <GradientStop Color="#B83822" Offset="1.0" />
+                  </LinearGradientBrush>
+                </Border.Background>
+                <UIElement.Effect>
+                  <DropShadowEffect BlurRadius="12" Color="#CE422B" Opacity="0.5" ShadowDepth="2" />
+                </UIElement.Effect>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                  <Viewbox x:Name="btnIconBox"
+                           Width="{Binding Path=(rust_devblog:IconHelper.IconWidth), RelativeSource={RelativeSource TemplatedParent}}"
+                           Height="{Binding Path=(rust_devblog:IconHelper.IconHeight), RelativeSource={RelativeSource TemplatedParent}}"
+                           Margin="0,0,8,0"
+                           VerticalAlignment="Center">
+                    <Path x:Name="btnIcon"
+                          Data="{Binding Path=(rust_devblog:IconHelper.Icon), RelativeSource={RelativeSource TemplatedParent}}"
+                          Fill="{Binding Path=(rust_devblog:IconHelper.IconFill), RelativeSource={RelativeSource TemplatedParent}}"
+                          Stretch="Uniform" />
+                  </Viewbox>
+                  <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                </StackPanel>
+              </Border>
+              <ControlTemplate.Triggers>
+                <Trigger Property="rust_devblog:IconHelper.Icon" Value="{x:Null}">
+                  <Setter TargetName="btnIconBox" Property="Visibility" Value="Collapsed" />
+                </Trigger>
+                <Trigger Property="rust_devblog:IconHelper.IconFill" Value="{x:Null}">
+                  <Setter TargetName="btnIcon" Property="Fill" Value="{Binding Foreground, RelativeSource={RelativeSource TemplatedParent}}" />
+                </Trigger>
+                <Trigger Property="UIElement.IsMouseOver" Value="True">
+                  <Setter TargetName="btnBorder" Property="Border.Background">
+                    <Setter.Value>
+                      <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                        <GradientStop Color="#E04B32" Offset="0.0" />
+                        <GradientStop Color="#CE422B" Offset="1.0" />
+                      </LinearGradientBrush>
+                    </Setter.Value>
+                  </Setter>
+                </Trigger>
+              </ControlTemplate.Triggers>
+            </ControlTemplate>
+          </Setter.Value>
+        </Setter>
+      </Style>
+
+      <Style x:Key="WinControlBtn" TargetType="{x:Type Button}">
+        <Setter Property="Background" Value="#00FFFFFF" />
+        <Setter Property="Foreground" Value="#888894" />
+        <Setter Property="Width" Value="38" />
+        <Setter Property="Height" Value="32" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="Template">
+          <Setter.Value>
+            <ControlTemplate TargetType="{x:Type Button}">
+              <Border Name="btnBorder" Background="{TemplateBinding Background}" CornerRadius="4">
+                <Path Data="{StaticResource IconMinus}" Stroke="{TemplateBinding Foreground}" StrokeThickness="1.5" HorizontalAlignment="Center" VerticalAlignment="Center" SnapsToDevicePixels="True" />
+              </Border>
+              <ControlTemplate.Triggers>
+                <Trigger Property="UIElement.IsMouseOver" Value="True">
+                  <Setter TargetName="btnBorder" Property="Border.Background" Value="#2A2A32" />
+                  <Setter Property="Foreground" Value="#FFFFFF" />
+                </Trigger>
+              </ControlTemplate.Triggers>
+            </ControlTemplate>
+          </Setter.Value>
+        </Setter>
+      </Style>
+
+      <Style x:Key="WinCloseBtn" BasedOn="{StaticResource WinControlBtn}" TargetType="{x:Type Button}">
+        <Setter Property="Template">
+          <Setter.Value>
+            <ControlTemplate TargetType="{x:Type Button}">
+              <Border Name="btnBorder" Background="{TemplateBinding Background}" CornerRadius="0,10,0,0">
+                <Path Data="{StaticResource IconCross}" Stroke="{TemplateBinding Foreground}" StrokeThickness="1.5" HorizontalAlignment="Center" VerticalAlignment="Center" SnapsToDevicePixels="True" />
+              </Border>
+              <ControlTemplate.Triggers>
+                <Trigger Property="UIElement.IsMouseOver" Value="True">
+                  <Setter TargetName="btnBorder" Property="Border.Background" Value="#CE422B" />
+                  <Setter Property="Foreground" Value="#FFFFFF" />
+                </Trigger>
+              </ControlTemplate.Triggers>
+            </ControlTemplate>
+          </Setter.Value>
+        </Setter>
+      </Style>
+    </ResourceDictionary>
+  </FrameworkElement.Resources>
+  <Grid Margin="12">
+    <Border Background="{StaticResource BgDarkBrush}" CornerRadius="10" BorderBrush="#2A2A32" BorderThickness="1" MouseDown="TitleBar_MouseDown">
+      <UIElement.Effect>
+        <DropShadowEffect BlurRadius="12" Color="#000000" Opacity="0.5" ShadowDepth="3" />
+      </UIElement.Effect>
+      <Grid>
+        <Grid.RowDefinitions>
+          <RowDefinition Height="38" />
+          <RowDefinition Height="*" />
+          <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <Border Grid.Row="0" Background="#1A1A1E" CornerRadius="10,10,0,0">
+          <Grid>
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="14,0,0,0">
+              <Border Background="#CE422B" CornerRadius="4" Width="22" Height="22" Margin="0,0,8,0">
+                <Path Data="{StaticResource IconLockOpen}" Fill="#FFFFFF" Width="12" Height="12" Stretch="Uniform" HorizontalAlignment="Center" VerticalAlignment="Center" />
+              </Border>
+              <TextBlock Name="TxtTitle" Text="Патч 480 (No-Steam / Spacewar)" FontFamily="{StaticResource HeaderFontFamily}" Foreground="#EEEEEE" FontWeight="Black" FontSize="13" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,4,0">
+              <Button Style="{StaticResource WinControlBtn}" Margin="0,0,4,0" Click="BtnMinimize_Click" />
+              <Button Style="{StaticResource WinCloseBtn}" Click="BtnClose_Click" />
+            </StackPanel>
+          </Grid>
+        </Border>
+        <Border Grid.Row="1" Background="{StaticResource PanelBgBrush}" CornerRadius="8" BorderBrush="#2A2A32" BorderThickness="1" Margin="14,12,14,12" Padding="18">
+          <Grid>
+            <Grid.RowDefinitions>
+              <RowDefinition Height="Auto" />
+              <RowDefinition Height="Auto" />
+              <RowDefinition Height="Auto" />
+              <RowDefinition Height="Auto" />
+              <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Border Grid.Row="0" Background="#0A0A0C" CornerRadius="6" Padding="3" Margin="0,0,0,12">
+              <Grid>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="*" />
+                  <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <RadioButton Name="TabClient" Content="Клиент" Style="{StaticResource ModernTabButton}" IsChecked="True" Checked="Tab_SelectionChanged" Unchecked="Tab_SelectionChanged" rust_devblog:IconHelper.Icon="{StaticResource IconClient}" />
+                <RadioButton Name="TabServer" Content="Сервер" Grid.Column="1" Style="{StaticResource ModernTabButton}" Checked="Tab_SelectionChanged" Unchecked="Tab_SelectionChanged" rust_devblog:IconHelper.Icon="{StaticResource IconServer}" />
+              </Grid>
+            </Border>
+            <TextBlock Name="TxtSelectLabel" Grid.Row="1" Text="Выберите папку из списка или укажите вручную:" Foreground="#EEEEEE" FontSize="12" FontWeight="Bold" Margin="0,0,0,10" />
+            <Grid Row="2" Margin="0,0,0,12">
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+              </Grid.ColumnDefinitions>
+              <ComboBox Name="CmbFolders" Grid.Column="0" Style="{StaticResource ModernComboBox}" Margin="0,0,8,0" SelectionChanged="CmbFolders_SelectionChanged" />
+              <Button Name="BtnBrowseFolder" Grid.Column="1" Content="Обзор..." Style="{StaticResource ModernBtn}" Click="BtnBrowseFolder_Click" rust_devblog:IconHelper.Icon="{StaticResource IconFolder}" />
+            </Grid>
+            <Border Grid.Row="3" Background="#0A0A0C" BorderBrush="#2A2A32" BorderThickness="1" CornerRadius="6" Padding="12" Margin="0,0,0,12">
+              <StackPanel>
+                <Grid Margin="0,0,0,4">
+                  <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <Path Data="{StaticResource IconKey}" Fill="#888894" Width="12" Height="12" Margin="0,0,6,0" VerticalAlignment="Center" Stretch="Uniform" />
+                    <TextBlock Name="LblDetectedAppId" Text="Обнаруженный AppId: " Foreground="#888894" FontWeight="Bold" FontSize="11.5" />
+                    <TextBlock Name="TxtDetectedAppId" Text="Загрузка..." Foreground="#38BDF8" FontWeight="Black" FontSize="11.5" />
+                  </StackPanel>
+                  <Border Name="BadgeAppIdStatus" HorizontalAlignment="Right" CornerRadius="4" Padding="6,2" Background="#222228">
+                    <TextBlock Name="TxtAppIdStatus" Text="Проверка..." Foreground="#888894" FontSize="10.5" FontWeight="Bold" />
+                  </Border>
+                </Grid>
+                <TextBlock Name="TxtFileLocation" Text="Файл: ..." Foreground="#888894" FontSize="11" TextTrimming="CharacterEllipsis" />
+              </StackPanel>
+            </Border>
+            <Border Name="PnlResultNotification" Grid.Row="4" CornerRadius="6" Padding="12" Visibility="Collapsed" VerticalAlignment="Center">
+              <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                <Path Name="IconNotification" Width="18" Height="18" Margin="0,0,8,0" Stretch="Uniform" VerticalAlignment="Center" />
+                <TextBlock Name="TxtNotificationMessage" Text="Сообщение" Foreground="#FFFFFF" FontWeight="Bold" FontSize="12" TextWrapping="Wrap" VerticalAlignment="Center" />
+              </StackPanel>
+            </Border>
+          </Grid>
+        </Border>
+        <Border Grid.Row="2" Margin="14,0,14,14">
+          <Grid>
+            <Button Name="BtnCancel" Content="Отмена" Style="{StaticResource ModernBtn}" HorizontalAlignment="Left" Padding="18,8" Click="BtnCancel_Click" rust_devblog:IconHelper.Icon="{StaticResource IconCross}" />
+            <Button Name="BtnApplyPatch" Content="Пропатчить на AppId 480" Style="{StaticResource PrimaryActionBtn}" HorizontalAlignment="Right" Click="BtnApplyPatch_Click" rust_devblog:IconHelper.Icon="{StaticResource IconLockOpen}" />
+          </Grid>
+        </Border>
+      </Grid>
+    </Border>
+  </Grid>
+</Window>
